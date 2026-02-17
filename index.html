@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <title>Boarding Pass QR Generator</title>
+    <link rel="stylesheet" href="style.css">
+
+
+</head>
+
+<body>
+
+
+    <!-- HEADER -->
+    <header>
+        <h1>Boarding Pass QR Generator</h1>
+        <p>Enter flight details to generate QR code</p>
+    </header>
+
+    <!-- FORM SECTION -->
+    <main>
+        <form id="boardingForm">
+
+            <div class="field">
+                <label>Passenger Name</label>
+                <input type="text" id="name" placeholder="Enter name" required>
+            </div>
+
+            <div class="field">
+                <label>Flight Number</label>
+                <input type="text" id="flight" placeholder="Enter flight number" required>
+            </div>
+
+            <div class="field">
+                <label>Seat Number</label>
+                <input type="text" id="seat" placeholder="Enter seat number" required>
+            </div>
+
+            <div class="field">
+                <label>Boarding Date</label>
+                <input type="date" id="date" required>
+            </div>
+
+            <div class="field">
+                <label>Boarding Time</label>
+                <input type="time" id="time" required>
+            </div>
+
+            <div class="field">
+                <label>Terminal</label>
+                <input type="text" id="terminal" value="T1" readonly>
+            </div>
+
+            <div class="field">
+                <label>Gate Number</label>
+                <select id="gate" required>
+                    <option value="" disabled selected>Select gate</option>
+                    <option value="A1">A1</option>
+                    <option value="A2">A2</option>
+                    <option value="B1">B1</option>
+                    <option value="B2">B2</option>
+                    <option value="C1">C1</option>
+                    <option value="C2">C2</option>
+                </select>
+            </div>
+
+            <button type="button" id="generateBtn">
+                Generate QR Code
+            </button>
+            <button type="button" id="reloadBtn">
+                Reload / Clear
+            </button>
+
+        </form>
+
+        <!-- QR OUTPUT -->
+        <div id="qrResult">
+            <!-- QR code will appear here later -->
+        </div>
+
+
+    </main>
+    <script src="https://cdn.jsdelivr.net/npm/qrcodejs/qrcode.min.js"></script>
+    <script src="./script.js"></script>
+
+</body>
+
+</html>
